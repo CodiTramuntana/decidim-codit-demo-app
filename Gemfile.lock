@@ -57,6 +57,8 @@ GIT
     decidim-budgets (0.31.8)
       decidim-comments (= 0.31.8)
       decidim-core (= 0.31.8)
+    decidim-collaborative_texts (0.31.8)
+      decidim-core (= 0.31.8)
     decidim-comments (0.31.8)
       decidim-core (= 0.31.8)
       redcarpet (~> 3.5, >= 3.5.1)
@@ -161,6 +163,10 @@ GIT
       w3c_rspec_validators (~> 0.3.0)
       webmock (~> 3.18)
       wisper-rspec (~> 1.0)
+    decidim-elections (0.31.8)
+      decidim-admin (= 0.31.8)
+      decidim-core (= 0.31.8)
+      decidim-forms (= 0.31.8)
     decidim-forms (0.31.8)
       decidim-core (= 0.31.8)
     decidim-generators (0.31.8)
@@ -1018,7 +1024,9 @@ DEPENDENCIES
   daemons
   decidim!
   decidim-cdtb!
+  decidim-collaborative_texts!
   decidim-dev!
+  decidim-elections!
   delayed_job_active_record
   dotenv (~> 3.2.0)
   letter_opener_web
@@ -1091,10 +1099,12 @@ CHECKSUMS
   decidim-blogs (0.31.8)
   decidim-budgets (0.31.8)
   decidim-cdtb (0.6.1)
+  decidim-collaborative_texts (0.31.8)
   decidim-comments (0.31.8)
   decidim-core (0.31.8)
   decidim-debates (0.31.8)
   decidim-dev (0.31.8)
+  decidim-elections (0.31.8)
   decidim-forms (0.31.8)
   decidim-generators (0.31.8)
   decidim-meetings (0.31.8)
