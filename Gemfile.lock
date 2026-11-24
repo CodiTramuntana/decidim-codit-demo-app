@@ -198,6 +198,9 @@ GIT
       devise (~> 4.7)
       devise-i18n (~> 1.2)
       devise_invitable (~> 2.0, >= 2.0.9)
+    decidim-templates (0.31.8)
+      decidim-core (= 0.31.8)
+      decidim-forms (= 0.31.8)
     decidim-verifications (0.31.8)
       decidim-core (= 0.31.8)
 
@@ -1027,6 +1030,7 @@ DEPENDENCIES
   decidim-collaborative_texts!
   decidim-dev!
   decidim-elections!
+  decidim-templates!
   delayed_job_active_record
   dotenv (~> 3.2.0)
   letter_opener_web
@@ -1114,6 +1118,7 @@ CHECKSUMS
   decidim-sortitions (0.31.8)
   decidim-surveys (0.31.8)
   decidim-system (0.31.8)
+  decidim-templates (0.31.8)
   decidim-verifications (0.31.8)
   declarative-builder (0.2.0) sha256=2a46988c32b97c9e77c7739b7bbdd4ab7042c9584836c4abf5ac90024af6f1af
   declarative-option (0.1.0) sha256=17508349f51c5631e5ad4158c29f78a4b2de618abffa066d76c11953705f91bc

@@ -10,6 +10,7 @@ gem "decidim", DECIDIM_VERSION
 gem "decidim-cdtb", git: "https://github.com/CodiTramuntana/decidim-module-cdtb.git", branch: "main"
 gem "decidim-collaborative_texts", DECIDIM_VERSION
 gem "decidim-elections", DECIDIM_VERSION
+gem "decidim-templates", DECIDIM_VERSION
 
 gem "daemons"
 gem "delayed_job_active_record"
