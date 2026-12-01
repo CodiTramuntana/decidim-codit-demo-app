@@ -11,10 +11,11 @@ on:
 env:
   RUBY_VERSION: 3.3.4
   NODE_VERSION: 18.17.1
+  CHROME_VERSION: 151.0.7922.108
 
 jobs:
   test:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     services:
       postgres:
         image: postgres:11
@@ -58,10 +59,22 @@ jobs:
       - name: Set bundle local config vendor/bundle path
         run: bundle config set --local path 'vendor/bundle'
 
-      - name: Install ImageMagick
+      - name: Install ImageMagick and libvips
         run: |
           sudo apt-get update
-          sudo apt-get install -y imagemagick
+          sudo apt-get install -y imagemagick libvips
+
+      - name: Install Chrome ${{ env.CHROME_VERSION }}
+        shell: "bash"
+        run: |
+          sudo apt-get install -y libu2f-udev
+          wget --no-verbose -O /tmp/chrome.deb https://dl.google.com/linux/chrome/deb/pool/main/g/google-chrome-stable/google-chrome-stable_${{ env.CHROME_VERSION }}-1_amd64.deb
+          sudo dpkg -i /tmp/chrome.deb
+          rm /tmp/chrome.deb
+
+      - uses: nanasess/setup-chromedriver@v2
+        with:
+          chromedriver-version: ${{ env.CHROME_VERSION }}
 
       - name: Install Ruby deps
         uses: nick-invision/retry@v2
