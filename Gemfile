@@ -12,7 +12,7 @@ gem "decidim-demographics", DECIDIM_VERSION
 gem "decidim-initiatives", DECIDIM_VERSION
 gem "decidim-sortitions", DECIDIM_VERSION
 
-gem "decidim-cdtb", git: "https://github.com/CodiTramuntana/decidim-module-cdtb.git", branch: "main"
+gem "decidim-cdtb"
 
 gem "decidim-collaborative_texts", DECIDIM_VERSION
 gem "decidim-elections", DECIDIM_VERSION
